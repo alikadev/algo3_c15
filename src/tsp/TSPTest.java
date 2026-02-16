@@ -58,7 +58,7 @@ class TSPTest {
     }
     //------------------------------------------------------------
     public static void main (String[] args) {
-        int n = 10_000;  // TODO: tune this to reach a reasonable execution time
+        int n = 15_000;
         if (args.length < 1) {
             System.out.println("Usage: TSPTest nbOfCities [algoID...]");
             System.out.println("       ok, let's try with " + n + " cities...");
@@ -68,7 +68,7 @@ class TSPTest {
         TSPPoint[] pts = generatePoints(n);
         int[] path = new int[n];
         double res;
-        int[]  algos = {/*0, 11, 12, 13, 14, 15,*/ 26, 27};  // TODO: add your versions: ,11, 12,...
+        int[]  algos = {0, 11, 12, 13, 14, 15, 26, 27};
         TSP[]  tspClasses;
         long   t1, t2;
 

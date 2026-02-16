@@ -68,7 +68,7 @@ class TSPTest {
         TSPPoint[] pts = generatePoints(n);
         int[] path = new int[n];
         double res;
-        int[]  algos = {/*0, 11, 12, 13, 14,*/ 15, 26};  // TODO: add your versions: ,11, 12,...
+        int[]  algos = {/*0, 11, 12, 13, 14, 15,*/ 26, 27};  // TODO: add your versions: ,11, 12,...
         TSP[]  tspClasses;
         long   t1, t2;
 

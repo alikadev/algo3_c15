@@ -74,7 +74,7 @@ class TSPTest {
          * 2x = post algorithm change
          * 3x = loop unrolling
          */
-        int[]  algos = {/*0, 11, 12, 13, 14, 15, 26, 27,*/ 28, 30};
+        int[]  algos = {0, 11, 12, 13, 14, 15, 26, 27, 28, 30, 31};
         TSP[]  tspClasses;
         long   t1, t2;
 

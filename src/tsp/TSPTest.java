@@ -58,7 +58,7 @@ class TSPTest {
     }
     //------------------------------------------------------------
     public static void main (String[] args) {
-        int n = 30_000;
+        int n = 80_000;
         if (args.length < 1) {
             System.out.println("Usage: TSPTest nbOfCities [algoID...]");
             System.out.println("       ok, let's try with " + n + " cities...");
@@ -68,7 +68,13 @@ class TSPTest {
         TSPPoint[] pts = generatePoints(n);
         int[] path = new int[n];
         double res;
-        int[]  algos = {0, 11, 12, 13, 14, 15, 26, 27, 28};
+        /* Algorithm numbering
+         * 0 = original
+         * 1x = pre algorithm change
+         * 2x = post algorithm change
+         * 3x = loop unrolling
+         */
+        int[]  algos = {/*0, 11, 12, 13, 14, 15, 26, 27,*/ 28, 30};
         TSP[]  tspClasses;
         long   t1, t2;
 

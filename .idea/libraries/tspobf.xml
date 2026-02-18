@@ -1,7 +1,8 @@
 <component name="libraryTable">
   <library name="tspobf">
     <CLASSES>
-      <root url="jar://$USER_HOME$/Downloads/tspobf.jar!/" />
+      <root url="jar://$PROJECT_DIR$/tsp-jmh.jar!/" />
+      <root url="jar://$PROJECT_DIR$/tspobf.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />
